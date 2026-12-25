@@ -822,3 +822,11 @@
 {"ts": "2026-12-25T12:41:03Z", "service_id": "building_permission", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 1528, "error_type": ""}
 {"ts": "2026-12-25T12:41:03Z", "service_id": "bccms", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 1079, "error_type": ""}
 {"ts": "2026-12-25T12:41:03Z", "service_id": "grievance_sahaaya", "health": "down", "status_after": "DOWN", "http_status": null, "response_time_ms": 400, "error_type": "SSL_ERROR"}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "gba_main_site", "health": "down", "status_after": "DOWN", "http_status": null, "response_time_ms": 20545, "error_type": "TIMEOUT"}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "property_tax", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 1455, "error_type": ""}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "e_khata", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 932, "error_type": ""}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "trade_license", "health": "down", "status_after": "DOWN", "http_status": null, "response_time_ms": 20056, "error_type": "TIMEOUT"}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "trade_license_renewal", "health": "down", "status_after": "DOWN", "http_status": null, "response_time_ms": 20079, "error_type": "TIMEOUT"}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "building_permission", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 1698, "error_type": ""}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "bccms", "health": "healthy", "status_after": "OPERATIONAL", "http_status": 200, "response_time_ms": 1062, "error_type": ""}
+{"ts": "2026-12-25T19:00:04Z", "service_id": "grievance_sahaaya", "health": "down", "status_after": "DOWN", "http_status": null, "response_time_ms": 526, "error_type": "SSL_ERROR"}
